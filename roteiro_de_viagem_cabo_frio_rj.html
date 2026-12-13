@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roteiro de Viagem — Cabo Frio, RJ</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Newsreader (Editorial Serif) & Plus Jakarta Sans (Clean Sans) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['Newsreader', 'Georgia', 'serif'],
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        paper: '#FAF8F5',
+                        sand: {
+                            50: '#F5F2EC',
+                            100: '#EFECE6',
+                            200: '#E6E0D6',
+                            300: '#D5CEC2',
+                        },
+                        ink: {
+                            900: '#1F2421',
+                            700: '#3D4440',
+                            500: '#68706B',
+                        },
+                        sage: {
+                            bg: '#EBF2EE',
+                            border: '#D3E2DA',
+                            text: '#2D5A43',
+                        },
+                        marine: {
+                            DEFAULT: '#2C4A52',
+                            light: '#EEF3F4',
+                            border: '#D5E0E3',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #FAF8F5;
+            color: #1F2421;
+            -webkit-font-smoothing: antialiased;
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        .photo-frame img {
+            transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .photo-frame:hover img {
+            transform: scale(1.03);
+        }
+    </style>
+</head>
+<body class="selection:bg-sage-bg selection:text-sage-text pb-24">
+
+    <!-- Editorial Header -->
+    <header class="max-w-4xl mx-auto px-5 pt-10 pb-8 sm:pt-16 sm:pb-12 border-b border-sand-200">
+        <div class="flex flex-col gap-3">
+            <p class="text-xs uppercase tracking-[0.18em] text-ink-500 font-medium">
+                17 a 22 de dezembro &middot; Saída de Piracicaba, SP
+            </p>
+            <h1 class="font-serif text-4xl sm:text-5xl md:text-[54px] font-medium tracking-tight text-ink-900 leading-[1.08]">
+                Roteiro de Viagem — Cabo Frio, RJ
+            </h1>
+            <p class="text-ink-700 text-base sm:text-lg max-w-2xl leading-relaxed mt-1 font-normal">
+                Guia prático dos nossos dias no litoral: horários de estrada, paradas planejadas, passeios e tempo livre para descansar sem pressa.
+            </p>
+        </div>
+
+        <!-- Subtle Editorial Photo Grid -->
+        <div class="grid grid-cols-12 gap-3 sm:gap-4 mt-8 sm:mt-10">
+            <!-- Main wide beach photo -->
+            <figure class="col-span-12 sm:col-span-7 photo-frame overflow-hidden rounded-xl bg-sand-100 border border-sand-200 relative group">
+                <img 
+                    src="https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=1000&q=80" 
+                    alt="Faixa de areia ampla e mar atlântico na Praia do Peró" 
+                    onerror="this.src='https://placehold.co/1000x650/EFECE6/68706B?text=Praia+do+Per%C3%B3'"
+                    class="w-full h-56 sm:h-72 object-cover"
+                >
+                <figcaption class="absolute bottom-2.5 left-3 bg-paper/90 backdrop-blur-xs text-ink-700 text-[11px] px-2.5 py-1 rounded-md border border-sand-200">
+                    Praia do Peró &middot; Em frente à hospedagem
+                </figcaption>
+            </figure>
+
+            <!-- Secondary stacked photos -->
+            <div class="col-span-12 sm:col-span-5 grid grid-cols-2 sm:grid-cols-1 gap-3 sm:gap-4">
+                <figure class="photo-frame overflow-hidden rounded-xl bg-sand-100 border border-sand-200 relative">
+                    <img 
+                        src="https://images.unsplash.com/photo-1509233725247-49e657c54213?auto=format&fit=crop&w=800&q=80" 
+                        alt="Areia e ondas naturais do litoral fluminense" 
+                        onerror="this.src='https://placehold.co/800x400/EFECE6/68706B?text=Praias+da+Regi%C3%A3o'"
+                        class="w-full h-36 sm:h-[136px] object-cover"
+                    >
+                    <figcaption class="absolute bottom-2 left-2.5 bg-paper/90 backdrop-blur-xs text-ink-700 text-[11px] px-2 py-0.5 rounded-md border border-sand-200">
+                        Praias da região
+                    </figcaption>
+                </figure>
+                <figure class="photo-frame overflow-hidden rounded-xl bg-sand-100 border border-sand-200 relative">
+                    <img 
+                        src="https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=800&q=80" 
+                        alt="Barcos na costa brasileira" 
+                        onerror="this.src='https://placehold.co/800x400/EFECE6/68706B?text=Passeio+de+Barco'"
+                        class="w-full h-36 sm:h-[136px] object-cover"
+                    >
+                    <figcaption class="absolute bottom-2 left-2.5 bg-paper/90 backdrop-blur-xs text-ink-700 text-[11px] px-2 py-0.5 rounded-md border border-sand-200">
+                        Passeio de barco &amp; mirantes
+                    </figcaption>
+                </figure>
+            </div>
+        </div>
+
+        <!-- Essential Trip Info Strip -->
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-8 pt-6 border-t border-sand-200">
+            <!-- Hospedagem -->
+            <div class="sm:col-span-2 bg-sand-50 border border-sand-200 rounded-xl p-4 flex flex-col justify-between gap-2">
+                <div>
+                    <span class="text-[11px] uppercase tracking-wider text-ink-500 font-semibold block">Hospedagem Base</span>
+                    <p class="font-serif text-lg sm:text-xl text-ink-900 mt-0.5">
+                        Flat 104-A, Av. dos Pescadores, 1 — Praia do Peró, Cabo Frio
+                    </p>
+                </div>
+                <div>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Avenida+dos+Pescadores+1+Pero+Cabo+Frio+RJ+28922-175" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-medium text-marine underline underline-offset-4 hover:text-ink-900 transition">
+                        <span>Abrir endereço no Google Maps</span>
+                        <span aria-hidden="true">&nearr;</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Deslocamento Resumo -->
+            <div class="bg-sand-50 border border-sand-200 rounded-xl p-4 flex flex-col justify-between">
+                <div>
+                    <span class="text-[11px] uppercase tracking-wider text-ink-500 font-semibold block">Trajeto Principal</span>
+                    <p class="font-serif text-lg sm:text-xl text-ink-900 mt-0.5">
+                        Piracicaba &rarr; Cabo Frio
+                    </p>
+                </div>
+                <p class="text-xs text-ink-500 mt-2">
+                    ~702 km &middot; ~8h15 de direção (~9h30 com paradas)
+                </p>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-4xl mx-auto px-5 mt-8">
+
+        <!-- Minimal Single-Level Date Navigation -->
+        <div class="sticky top-0 z-30 bg-paper/95 backdrop-blur-sm py-3 border-b border-sand-200 mb-8">
+            <div class="flex items-center gap-1.5 sm:gap-2 overflow-x-auto no-scrollbar" id="dayTabs">
+                <!-- Rendered via JS -->
+            </div>
+        </div>
+
+        <!-- Itinerary Days List -->
+        <div id="itineraryFeed" class="space-y-12">
+            <!-- Rendered via JS -->
+        </div>
+
+        <!-- Subtle Footer Note -->
+        <footer class="mt-16 pt-8 border-t border-sand-200 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-ink-500">
+            <p>Cabo Frio, RJ &middot; 17 a 22 de Dezembro</p>
+            <p>Os horários são referências para manter a viagem leve e organizada.</p>
+        </footer>
+    </main>
+
+    <script>
+        // ==========================================
+        // DADOS DO ROTEIRO (POR DATA DO CALENDÁRIO)
+        // ==========================================
+        const itinerary = [
+            {
+                id: '17-12',
+                shortLabel: '17/12',
+                heading: '17/12 &middot; Quinta-feira — Viagem para o Litoral',
+                weather: '🌧️ 23°–26°C · Chuva (75%)',
+                summary: 'Trajeto de ~702 km saindo de Piracicaba (~8h15 de direção + paradas na estrada).',
+                photo: null,
+                items: [
+                    {
+                        time: '08:00',
+                        type: 'general',
+                        tag: 'Manhã',
+                        title: 'Acordar e passada rápida na ESALQ',
+                        detail: 'Última conferência nas bagagens antes de pegar a estrada.'
+                    },
+                    {
+                        time: '10:00 – 20:00',
+                        type: 'road',
+                        tag: 'Estrada (~8h15 + paradas)',
+                        title: 'Viagem Piracicaba &rarr; Praia do Peró, Cabo Frio',
+                        detail: 'Previsão de ~8h15 de direção efetiva com duas pausas na estrada (após ~2h de viagem e antes/depois da Ponte Rio-Niterói). Chegada estimada entre 20:00 e 21:00 conforme o trânsito.'
+                    },
+                    {
+                        time: 'Noite',
+                        type: 'general',
+                        tag: 'Chegada',
+                        title: 'Check-in no apartamento e descanso',
+                        detail: 'Acomodação no Flat 104-A (Av. dos Pescadores, 1 — Praia do Peró) e descanso da viagem.'
+                    }
+                ]
+            },
+            {
+                id: '18-12',
+                shortLabel: '18/12',
+                heading: '18/12 &middot; Sexta-feira — Praia e Descanso',
+                weather: '🌦️ 23°–26°C · Chuva leve (55%)',
+                summary: 'Dia sem horários marcados para aproveitar o mar e recuperar as energias.',
+                photo: {
+                    url: 'https://images.unsplash.com/photo-1473116763249-2faaef81ccda?auto=format&fit=crop&w=1000&q=80',
+                    caption: 'Dia livre entre a Praia do Peró e a Praia das Conchas'
+                },
+                items: [
+                    {
+                        time: 'Manhã',
+                        type: 'general',
+                        tag: 'Manhã',
+                        title: 'Café da manhã tranquilo',
+                        detail: 'Sem despertador, no próprio flat ou padaria próxima.'
+                    },
+                    {
+                        time: '10:00 – 17:00',
+                        type: 'free',
+                        tag: 'Horário Livre',
+                        title: 'Dia livre na Praia do Peró ou Praia das Conchas',
+                        detail: 'Praia bem em frente ao flat, com opção de ida rápida (~10 min de carro) até a vizinha Praia das Conchas. Foco em descansar na areia e curtir o mar sem pressa.'
+                    },
+                    {
+                        time: 'Noite',
+                        type: 'free',
+                        tag: 'Horário Livre',
+                        title: 'Programação livre à noite',
+                        detail: 'Opção de dormir mais cedo para descansar ou passear pelo centro / Boulevard Canal (~15 min de carro).'
+                    }
+                ]
+            },
+            {
+                id: '19-12',
+                shortLabel: '19/12',
+                heading: '19/12 &middot; Sábado — Mirante do Forte',
+                weather: '🌦️ 25°–29°C · Chuva leve (75%)',
+                summary: 'Manhã panorâmica na Praia do Forte e restante do dia livre.',
+                photo: {
+                    url: 'https://images.unsplash.com/photo-1505142468610-359e7d316be0?auto=format&fit=crop&w=1000&q=80',
+                    caption: 'Vista costeira e ondas na região do Forte'
+                },
+                items: [
+                    {
+                        time: '09:00 – 11:00',
+                        type: 'general',
+                        tag: 'Passeio',
+                        title: 'Visita ao Mirante do Forte (Forte São Mateus) e Praia do Forte',
+                        detail: 'Trajeto curto de ~20 min de carro (9 km) saindo do Peró para caminhar pela orla e ver a vista do mirante.'
+                    },
+                    {
+                        time: '11:00 – 14:00',
+                        type: 'free',
+                        tag: 'Horário Livre',
+                        title: 'Manhã livre na Praia do Forte',
+                        detail: 'Tempo livre para banho de mar na região antes de voltar para a base.'
+                    },
+                    {
+                        time: 'Tarde e Noite',
+                        type: 'free',
+                        tag: 'Horário Livre',
+                        title: 'Descanso no flat ou Praia do Peró',
+                        detail: 'Tarde e noite livres para aproveitar o apartamento ou voltar para a praia em frente.'
+                    }
+                ]
+            },
+            {
+                id: '20-12',
+                shortLabel: '20/12',
+                heading: '20/12 &middot; Domingo — Passeio de Barco',
+                weather: '⛅ 26°–29°C · Nublado / pancadas (75%)',
+                summary: 'Passeio de barco das 10h às 15h pelas praias da região e fim de tarde livre.',
+                photo: {
+                    url: 'https://images.unsplash.com/photo-1520454974749-611b7248ffdb?auto=format&fit=crop&w=1000&q=80',
+                    caption: 'Passeio de barco pela costa de Cabo Frio e Arraial'
+                },
+                items: [
+                    {
+                        time: '09:15',
+                        type: 'road',
+                        tag: 'Deslocamento (~25 min)',
+                        title: 'Saída para o ponto de embarque',
+                        detail: 'Trajeto rápido de carro (~15 min até o Canal de Cabo Frio ou ~25 a 30 min até o cais de Arraial do Cabo).'
+                    },
+                    {
+                        time: '10:00 – 15:00',
+                        type: 'general',
+                        tag: 'Passeio',
+                        title: 'Passeio de barco pelas praias da região',
+                        detail: 'Duração de 5 horas pelo litoral. Valor: R$ 100 por pessoa.'
+                    },
+                    {
+                        time: '15:00 – 15:30',
+                        type: 'road',
+                        tag: 'Deslocamento (~25 min)',
+                        title: 'Retorno para o apartamento no Peró',
+                        detail: 'Volta tranquila para a hospedagem logo após o desembarque.'
+                    },
+                    {
+                        time: '15:30 – 23:00',
+                        type: 'free',
+                        tag: 'Horário Livre',
+                        title: 'Final de tarde e noite livres',
+                        detail: 'Banho, descanso pós-passeio e noite sem horário marcado.'
+                    }
+                ]
+            },
+            {
+                id: '21-12',
+                shortLabel: '21/12',
+                heading: '21/12 &middot; Segunda-feira — A Definir',
+                weather: '⛅ 26°–29°C · Nublado / pancadas (75%)',
+                summary: 'Programação em aberto para decidirmos juntos conforme o ritmo e o clima dos primeiros dias.',
+                photo: null,
+                items: [
+                    {
+                        time: 'A definir',
+                        type: 'free',
+                        tag: 'Escolha em Família',
+                        title: 'Decisão na véspera conforme a disposição da turma',
+                        detail: 'Dependendo de como estiver o cansaço e o tempo depois da praia e do barco, escolhemos uma das três experiências abaixo:'
+                    },
+                    {
+                        time: 'Opção 1',
+                        type: 'road',
+                        tag: 'Mais Estrada',
+                        title: 'Bate-volta ao Rio de Janeiro (Cristo Redentor)',
+                        detail: 'Para quem estiver com energia de estrada (~2h30 de ida + ~2h30 de volta) para conhecer o Cristo Redentor (ingresso/van ~R$ 100 por pessoa).'
+                    },
+                    {
+                        time: 'Opção 2',
+                        type: 'general',
+                        tag: 'Deslocamento Curto',
+                        title: 'Explorar praias vizinhas por terra (Arraial do Cabo ou Búzios)',
+                        detail: 'Passeio curto de carro (~30 a 45 min) para conhecer praias de Arraial do Cabo ou caminhar por Búzios.'
+                    },
+                    {
+                        time: 'Opção 3',
+                        type: 'free',
+                        tag: 'Descanso Total',
+                        title: 'Ficar pelo Peró, Praia das Conchas ou Ilha do Japonês',
+                        detail: 'Zero estrada antes da volta: aproveitar o último dia inteiro com calma bem perto do flat e arrumar as malas sem pressa.'
+                    }
+                ]
+            },
+            {
+                id: '22-12',
+                shortLabel: '22/12',
+                heading: '22/12 &middot; Terça-feira — Volta para Casa',
+                weather: '🌤️ 26°–28°C · Sol entre nuvens (15%)',
+                summary: 'Check-out às 10h e retorno de ~702 km para Piracicaba.',
+                photo: null,
+                items: [
+                    {
+                        time: '08:30 – 10:00',
+                        type: 'general',
+                        tag: 'Check-out',
+                        title: 'Café da manhã, conferência do flat e check-out',
+                        detail: 'Conferir documentos, carregadores e bagagens antes de sair.'
+                    },
+                    {
+                        time: '10:00 – 19:30',
+                        type: 'road',
+                        tag: 'Estrada (~8h15 + paradas)',
+                        title: 'Viagem de retorno Cabo Frio &rarr; Piracicaba',
+                        detail: 'Previsão de ~8h15 de direção efetiva com paradas rápidas para refeição e descanso na estrada. Chegada prevista em Piracicaba por volta das 19:30.'
+                    }
+                ]
+            }
+        ];
+
+        // ==========================================
+        // NAVEGAÇÃO POR DATA
+        // ==========================================
+        let selectedDayId = 'all';
+
+        function renderDayTabs() {
+            const container = document.getElementById('dayTabs');
+            const isAll = selectedDayId === 'all';
+
+            let html = `
+                <button onclick="selectDay('all')" class="shrink-0 px-3.5 py-2 rounded-lg text-xs sm:text-sm font-medium transition cursor-pointer border ${
+                    isAll 
+                    ? 'bg-ink-900 border-ink-900 text-paper font-semibold' 
+                    : 'bg-transparent border-transparent text-ink-500 hover:text-ink-900 hover:bg-sand-50'
+                }">
+                    Todos os dias
+                </button>
+            `;
+
+            itinerary.forEach(day => {
+                const active = selectedDayId === day.id;
+                html += `
+                    <button onclick="selectDay('${day.id}')" class="shrink-0 px-3.5 py-2 rounded-lg text-xs sm:text-sm font-medium transition cursor-pointer border ${
+                        active 
+                        ? 'bg-ink-900 border-ink-900 text-paper font-semibold' 
+                        : 'bg-transparent border-transparent text-ink-500 hover:text-ink-900 hover:bg-sand-50'
+                    }">
+                        ${day.shortLabel}
+                    </button>
+                `;
+            });
+
+            container.innerHTML = html;
+        }
+
+        function selectDay(dayId) {
+            selectedDayId = dayId;
+            renderDayTabs();
+            renderFeed();
+        }
+
+        function renderFeed() {
+            const container = document.getElementById('itineraryFeed');
+
+            const daysList = selectedDayId === 'all'
+                ? itinerary
+                : itinerary.filter(d => d.id === selectedDayId);
+
+            let html = '';
+
+            daysList.forEach(day => {
+                html += `
+                    <article class="scroll-mt-24">
+                        <!-- Date & Weather Header -->
+                        <div class="mb-5">
+                            <div class="flex flex-wrap items-center justify-between gap-2">
+                                <h2 class="font-serif text-2xl sm:text-3xl font-medium text-ink-900 leading-snug">
+                                    ${day.heading}
+                                </h2>
+                                <span class="inline-flex items-center text-xs font-medium text-ink-700 bg-sand-50 border border-sand-200 px-3 py-1 rounded-full">
+                                    ${day.weather}
+                                </span>
+                            </div>
+                            <p class="text-sm text-ink-500 mt-1.5">
+                                ${day.summary}
+                            </p>
+                        </div>
+
+                        ${day.photo ? `
+                            <figure class="photo-frame mb-6 overflow-hidden rounded-xl border border-sand-200 bg-sand-50">
+                                <img 
+                                    src="${day.photo.url}" 
+                                    alt="${day.photo.caption}" 
+                                    onerror="this.parentElement.style.display='none'"
+                                    class="w-full h-48 sm:h-64 object-cover"
+                                >
+                                <figcaption class="px-4 py-2 text-xs text-ink-500 border-t border-sand-200 bg-paper">
+                                    ${day.photo.caption}
+                                </figcaption>
+                            </figure>
+                        ` : ''}
+
+                        <!-- Schedule Cards -->
+                        <div class="space-y-3">
+                            ${day.items.map(item => renderScheduleRow(item)).join('')}
+                        </div>
+                    </article>
+                `;
+            });
+
+            container.innerHTML = html;
+        }
+
+        function renderScheduleRow(item) {
+            let cardStyle = 'bg-paper border-sand-200';
+            let badgeStyle = 'bg-sand-100 text-ink-700 border-sand-200';
+            let timeStyle = 'text-ink-900';
+
+            if (item.type === 'free') {
+                cardStyle = 'bg-sage-bg/75 border-sage-border';
+                badgeStyle = 'bg-sage-bg text-sage-text border-sage-border font-semibold';
+                timeStyle = 'text-sage-text';
+            } else if (item.type === 'road') {
+                cardStyle = 'bg-marine-light/60 border-marine-border';
+                badgeStyle = 'bg-marine-light text-marine border-marine-border font-medium';
+                timeStyle = 'text-marine';
+            }
+
+            return `
+                <div class="border ${cardStyle} rounded-xl p-4 sm:p-5 transition-colors">
+                    <div class="flex flex-col sm:flex-row sm:items-baseline gap-2 sm:gap-6">
+                        <!-- Time Column -->
+                        <div class="sm:w-36 shrink-0 flex items-center justify-between sm:block">
+                            <span class="text-sm font-semibold tracking-tight ${timeStyle}">
+                                ${item.time}
+                            </span>
+                            <span class="sm:hidden text-[11px] px-2.5 py-0.5 rounded-full border ${badgeStyle}">
+                                ${item.tag}
+                            </span>
+                        </div>
+
+                        <!-- Content Column -->
+                        <div class="flex-1">
+                            <div class="flex items-center justify-between gap-3">
+                                <h3 class="font-serif text-lg sm:text-[19px] font-medium text-ink-900 leading-snug">
+                                    ${item.title}
+                                </h3>
+                                <span class="hidden sm:inline-block shrink-0 text-[11px] px-2.5 py-0.5 rounded-full border ${badgeStyle}">
+                                    ${item.tag}
+                                </span>
+                            </div>
+                            ${item.detail ? `
+                                <p class="text-sm text-ink-700 mt-1.5 leading-relaxed">
+                                    ${item.detail}
+                                </p>
+                            ` : ''}
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        // Inicialização
+        document.addEventListener('DOMContentLoaded', () => {
+            renderDayTabs();
+            renderFeed();
+        });
+    </script>
+</body>
+</html>
